@@ -12,4 +12,4 @@ javadoc MojaKlasa.java
 javadoc *.java
 
 ### Wynik
-![Wynik użycia JavaDoc](https://github.com/Filip824/zse-docs-gh/blob/main/image.png)
+![Wynik użycia JavaDoc](https://github.com/Filip824/zse-docs-gh/blob/main/image-javadoc.png)
