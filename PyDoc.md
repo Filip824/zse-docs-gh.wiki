@@ -21,3 +21,4 @@ python3 -m pydoc -w MojaKlasa
 python3 -m pydoc -w MojModul/MojaKlasa
 
 ### Wynik
+![Wynik pyDoc](https://github.com/Filip824/zse-docs-gh/blob/main/image.png)
